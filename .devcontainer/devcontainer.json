@@ -1,0 +1,7 @@
+{
+  "name": "ga2-28629e",
+  "image": "ghcr.io/devcontainers/features/python:1",
+  "features": {},
+  "extensions": ["astral-sh.uv", "ms-python.python"],
+  "postCreateCommand": "pip install fastapi uvicorn[standard]"
+}
